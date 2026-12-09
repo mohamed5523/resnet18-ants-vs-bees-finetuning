@@ -80,7 +80,7 @@ python a13_finetune.py
 | `errors.png` | The 14 misclassified validation images with true and predicted labels |
 | `requirements.txt` | Pinned versions of torch, torchvision, scikit-learn and matplotlib |
 
-The graded submission was `mohamed-ashraf-a13.zip` with the first four files only. `README.md`, `requirements.txt` and `.gitignore` are for this repository.
+The LMS submission is `mohamed-ashraf-a13.zip` with the first four files only. `README.md`, `requirements.txt` and `.gitignore` are for this repository.
 
 ## Data
 
