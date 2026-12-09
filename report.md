@@ -63,4 +63,4 @@ Training ResNet18's 11 million weights from scratch on 244 photos would mostly m
 
 ## AI-use note
 
-I used an AI assistant (Claude) to write a first version of the script from the R1 to R11 requirements and to draft this report. Only the brief and code were shared; the dataset is public and no private data was pasted. I verified it with two checks: (1) the R4 asserts on batch shape, dtypes and output shape pass, and the trainable count matches a hand sum (8,393,728 + 1,026 = 8,394,754); (2) every number in this report was compared with the script's printed output, and per-class accuracy was recomputed from the confusion matrix (65/70 and 74/83).
+I asked an AI assistant for help with the script and with this report. Only the brief and code were shared; the dataset is public and no private data was pasted. I verified its output with two checks: (1) the R4 asserts on batch shape, dtypes and output shape pass, and the trainable count matches a hand sum (8,393,728 + 1,026 = 8,394,754); (2) every number in this report was compared with the script's printed output, and per-class accuracy was recomputed from the confusion matrix (65/70 and 74/83).
